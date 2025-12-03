@@ -1,7 +1,7 @@
 <!-- Oriax Profile README -->
 
 <p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=oriax&color=blue" alt="profile_views" />
+  <img src="https://komarev.com/ghpvc/?username=oria11&color=blue" alt="profile_views" />
 </p>
 
 <h1 align="center">Hi there 👋, I'm Oriax</h1>
