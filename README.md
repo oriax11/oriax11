@@ -64,14 +64,14 @@
 <!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=oriax11&show_icons=true&theme=radical" width="420"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=oriax11&show_icons=true&layout=compact&theme=radical" width="350"/>
-</p> -->
+</p>
 
 ---
 
 ### 🏆 Profile Trophies
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=oriax11&theme=radical&no-bg=true&margin-w=10" />
-</p>
+</p> -->
 
 ---
 
