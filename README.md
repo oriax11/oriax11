@@ -1,11 +1,11 @@
 <!-- Oriax Profile README -->
 
 <p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=oria11&color=blue" alt="profile_views" />
+  <img src="https://komarev.com/ghpvc/?username=oriax11&color=blue" alt="profile_views" />
 </p>
 
 <h1 align="center">Hi there 👋, I'm Oriax</h1>
-<h3 align="center">Aspiring Fullstack & Cloud / DevOps Engineer</h3>
+<h3 align="center">Aspiring Cybersecurity & Cloud / DevOps Engineer</h3>
 
 
 
